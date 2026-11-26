@@ -1,0 +1,468 @@
+=== CHAPTER ===
+id: lush_forest
+title: Emerald Canopy & The Frostline Gate
+subtitle: Chapter 3 - Lush Forest Hunting Grounds into Ice City
+recommended_level: 12
+start_location: ranger_camp
+starter_gold: 260
+starter_items: emerald_bowblade, ranger_brigandine, forest_salve, moon_dew
+starter_skills: gale_thrust, natures_mend
+intro: |
+  Towering moss-draped redwoods filter emerald light onto ferns and sparkling
+  brooks. At the Emerald Trailhead Camp, hunters sharpen steel before tracking
+  fierce forest monsters. Beyond the Moon Shrine rises Frostline Ridge—where
+  the green canopy yields to snow and the gleaming gates of Ice City await.
+
+# ---------------------------------------------------------------------------
+# Items
+# ---------------------------------------------------------------------------
+
+[ITEM: emerald_bowblade]
+name: Emerald Fang Blade
+type: weapon
+description: A razor-sharp ranger blade inlaid with jade forest-stone.
+price: 290
+attack: 30
+magic: 10
+max_upgrade: 5
+upgrade_cost: 75
+
+[ITEM: moonlit_katana]
+name: Moonlit Silver Katana
+type: weapon
+description: Forged for shrine guardians; its edge hums with crisp starlight.
+price: 440
+attack: 39
+magic: 15
+max_upgrade: 5
+upgrade_cost: 95
+
+[ITEM: ranger_brigandine]
+name: Emerald Ranger Brigandine
+type: armor
+description: Leaf-stitched leather over mithril links for swift forest hunts.
+price: 270
+defense: 22
+max_hp_bonus: 45
+max_upgrade: 5
+upgrade_cost: 70
+
+[ITEM: barkplate_armor]
+name: Ironwood Barkplate
+type: armor
+description: Living enchanted ironwood plates that shrug off monstrous claws.
+price: 420
+defense: 30
+max_hp_bonus: 70
+max_upgrade: 5
+upgrade_cost: 90
+
+[ITEM: stag_amulet]
+name: Silver Stag Amulet
+type: accessory
+description: A forest talisman boosting magic, defense, and vitality.
+price: 240
+defense: 5
+magic: 10
+max_hp_bonus: 25
+max_mp_bonus: 25
+max_upgrade: 4
+upgrade_cost: 75
+
+[ITEM: forest_salve]
+name: Wildherb Salve
+type: consumable
+description: Potent emerald salve brewed by rangers. Restores 130 HP.
+price: 55
+hp_restore: 130
+
+[ITEM: golden_honey_pot]
+name: Ancient Grove Honey
+type: consumable
+description: Sweet golden nectar that restores 220 HP and 40 MP.
+price: 115
+hp_restore: 220
+mp_restore: 40
+
+[ITEM: moon_dew]
+name: Silverbrook Moon-Dew
+type: consumable
+description: Cool glowing dew from forest springs. Restores 80 MP.
+price: 60
+mp_restore: 80
+
+[ITEM: shrine_key]
+name: Moonlit Root Key
+type: key
+description: A living wooden key entwined with silver ivy for the Moon Shrine.
+price: 0
+
+[ITEM: ice_city_pass]
+name: Glacial Transit Seal
+type: key
+description: A frosted medallion granting smooth passage through the Ice City gate.
+price: 0
+
+[ITEM: tempest_scroll]
+name: Scroll of Emerald Tempest
+type: scroll
+description: Teaches the sweeping Emerald Tempest spell.
+price: 210
+teaches: emerald_tempest
+
+# ---------------------------------------------------------------------------
+# Skills & Magic
+# ---------------------------------------------------------------------------
+
+[SKILL: gale_thrust]
+name: Gale Thrust
+kind: skill
+element: pierce
+description: A lunging wind-charged thrust that pierces heavy hides.
+mp_cost: 0
+power: 1.75
+bonus_damage: 14
+effect: bleed
+effect_chance: 0.55
+effect_duration: 2
+cooldown: 2
+unlock_level: 10
+auto_learn: true
+
+[SKILL: apex_cleave]
+name: Apex Hunter Cleave
+kind: skill
+element: slash
+description: A ferocious hunter finisher honed against giant beasts.
+mp_cost: 0
+power: 2.2
+bonus_damage: 20
+effect: stun
+effect_chance: 0.4
+effect_duration: 1
+cooldown: 3
+unlock_level: 13
+auto_learn: false
+
+[SKILL: natures_mend]
+name: Nature's Mend
+kind: magic
+element: holy
+description: Calls emerald woodland light to knit deep battle wounds.
+mp_cost: 22
+power: 1.4
+bonus_damage: 45
+target: self
+effect: heal
+heal_amount: 65
+cooldown: 0
+unlock_level: 11
+auto_learn: true
+
+[SKILL: emerald_tempest]
+name: Emerald Tempest
+kind: magic
+element: lightning
+description: Summons crackling gale-lightning through the canopy.
+mp_cost: 28
+power: 2.25
+bonus_damage: 22
+effect: stun
+effect_chance: 0.4
+effect_duration: 1
+cooldown: 2
+unlock_level: 12
+auto_learn: false
+
+# ---------------------------------------------------------------------------
+# Enemies
+# ---------------------------------------------------------------------------
+
+[ENEMY: timber_wolf]
+name: Silver Timber Wolf
+level: 11
+hp: 220
+attack: 33
+defense: 14
+magic: 8
+xp: 195
+gold: 95
+weakness: fire
+taunt: Low growls echo between fern-covered trunks!
+defeat_text: The wolf limps away into the mist.
+drops: forest_salve:0.5
+
+[ENEMY: moss_troll]
+name: Mossback Forest Troll
+level: 12
+hp: 275
+attack: 37
+defense: 18
+magic: 10
+xp: 245
+gold: 130
+weakness: fire
+taunt: Heavy footsteps shake the loam as a club crashes down!
+defeat_text: The troll topples into the ferns with a thunderous thud.
+abilities: Club Smash|1.35|none|0.4
+drops: shrine_key:0.5, forest_salve:0.6
+
+[ENEMY: thorn_dryad]
+name: Briar Thorn Spirit
+level: 12
+hp: 240
+attack: 34
+defense: 15
+magic: 24
+xp: 235
+gold: 120
+weakness: slash
+taunt: Razor vines whip upward from the moss!
+defeat_text: The briar thorns wither back into peaceful blossoms.
+abilities: Thorn Lash|1.3|bleed|0.45
+drops: moon_dew:0.55
+
+[ENEMY: river_hydra]
+name: Silverbrook Marsh Hydra
+level: 13
+hp: 310
+attack: 40
+defense: 18
+magic: 18
+xp: 295
+gold: 160
+weakness: lightning
+taunt: Three scaled heads surge out of the silver stream!
+defeat_text: The hydra splashes beneath the waterfall and retreats downstream.
+abilities: Triple Snap|1.4|bleed|0.35
+drops: golden_honey_pot:0.45, shrine_key:0.6
+
+[ENEMY: elder_treant]
+name: Gnarled Elder Treant
+level: 14
+hp: 350
+attack: 42
+defense: 23
+magic: 20
+xp: 340
+gold: 185
+weakness: fire
+taunt: Ancient roots groan as the tree sentinel awakens!
+defeat_text: The treant settles back into quiet slumber.
+drops: moon_dew:0.6, stag_amulet:0.25
+
+[ENEMY: forest_apex_behemoth]
+name: Canopy Apex Behemoth
+level: 15
+hp: 490
+attack: 48
+defense: 24
+magic: 24
+xp: 620
+gold: 420
+is_boss: true
+weakness: fire
+taunt: Leaves scatter as the horned sovereign of the Emerald Forest charges!
+defeat_text: The Apex Behemoth bows its colossal antlers and dissolves into emerald light.
+abilities: Antler Charge|1.45|none|0.4, Canopy Roar|1.3|bleed|0.35
+drops: golden_honey_pot:1.0, ice_city_pass:1.0
+flag_on_win: forest_cleared
+
+[ENEMY: frost_vanguard]
+name: Glaciaris Frost Vanguard
+level: 14
+hp: 360
+attack: 44
+defense: 22
+magic: 26
+xp: 410
+gold: 260
+is_duel: true
+weakness: fire
+taunt: Before entering Glaciaris, prove your blade can endure northern frost!
+defeat_text: The Vanguard salutes crisply. "Welcome to Ice City, Rikito!"
+abilities: Frost Halberd|1.35|none|0.4
+drops: ice_city_pass:1.0
+flag_on_win: ice_gate_open
+
+# ---------------------------------------------------------------------------
+# NPCs
+# ---------------------------------------------------------------------------
+
+[NPC: ranger_elise]
+name: Ranger Elise
+role: shopkeeper
+greeting: Keep your boots dry and your blade sharp, Rikito! These woods teem with monsters.
+dialogues:
+  - Silverbrook Glade holds the sealed Moon Shrine—search the woods for a Moonlit Root Key or the stag's blessing.
+  - Up north on Frostline Ridge, you can choose when to cross into Ice City!
+shop_items: forest_salve, golden_honey_pot, moon_dew, stag_amulet, tempest_scroll
+teaches: apex_cleave:220
+
+[NPC: fletcher_bram]
+name: Master Fletcher Bram
+role: blacksmith
+greeting: Emerald steel and ironwood bark! Bring your gear here for upgrades anytime.
+dialogues:
+  - Use 'upgrade' here to strengthen your weapons, armor, or accessories before Frostline Ridge.
+shop_items: emerald_bowblade, moonlit_katana, ranger_brigandine, barkplate_armor
+can_upgrade: true
+
+[NPC: gatekeeper_vael]
+name: Frostline Warden Vael
+role: duelist
+greeting: Beyond this ridge lies Glaciaris, the Crystal Ice City.
+dialogues:
+  - You can challenge my Frost Vanguard in a duel, or use 'travel icecity' when you are ready to enter Ice City!
+duel_enemy: frost_vanguard
+
+# ---------------------------------------------------------------------------
+# Doors & Chests
+# ---------------------------------------------------------------------------
+
+[DOOR: shrine_root_door]
+name: Moon Shrine Root Gate
+description: Interlocking silver roots seal the entrance to the Overgrown Moon Shrine.
+target_location: ancient_shrine
+locked: true
+key_item: shrine_key
+unlock_text: The Moonlit Root Key glows softly, and the silver roots part smoothly!
+
+[CHEST: mossy_hollow_chest]
+name: Moss-Draped Supply Cache
+description: A weathered ranger cache hidden beneath an ancient redwood root.
+locked: false
+gold: 165
+items: forest_salve, moon_dew
+unlock_text: You clear away the moss and claim the rangers' hidden supplies!
+
+[CHEST: moonlit_reliquary]
+name: Moonlit Shrine Reliquary
+description: A silver-inlaid coffer resting upon the shrine altar.
+locked: false
+gold: 360
+items: moonlit_katana, golden_honey_pot, tempest_scroll
+unlock_text: Silver light bathes the altar as you lift the Moonlit Reliquary!
+
+# ---------------------------------------------------------------------------
+# Branching Events
+# ---------------------------------------------------------------------------
+
+[EVENT: wounded_stag]
+name: The Silver-Horned Stag
+trigger: explore
+min_level: 10
+max_level: 20
+once: true
+chance: 0.75
+description: |
+  In a sunbeam between towering redwoods, a majestic silver-horned stag rests
+  with an arrow splintered in its flank while a Timber Wolf stalks nearby.
+choices:
+  - Drive off the wolf and tend the stag's wound -> combat:timber_wolf | You leap forward to shield the stag! Afterwards it drops a living Root Key at your feet. | xp:90 | item:shrine_key | flag:stag_blessing
+  - Quietly gather fallen herbs around the clearing -> reward | You harvest potent medicinal leaves without disturbing the wilds. | xp:60 | item:forest_salve
+
+[EVENT: lost_hunter]
+name: Trapped Hunter at Silverbrook
+trigger: enter
+min_level: 11
+max_level: 20
+once: true
+chance: 0.85
+description: |
+  A trailhead scout waves frantically from a boulder as a Marsh Hydra circles
+  the shallow ford!
+choices:
+  - Wade into Silverbrook and slay the Hydra -> combat:river_hydra | You draw your blade and charge into the splashing spray! | xp:110 | gold:120 | item:golden_honey_pot
+  - Toss a rope from the high bank to pull the scout up -> reward | You haul the scout to safety; he shares his spare silver coins and dew. | xp:70 | gold:95 | item:moon_dew
+
+[EVENT: frost_gate_choice]
+name: Threshold of the Ice City
+trigger: enter
+min_level: 12
+max_level: 30
+once: true
+chance: 1.0
+description: |
+  Biting northern wind swirls across Frostline Ridge. Below the cliffs glitters
+  Glaciaris—a metropolis of crystal spires and glowing blue lanterns. Warden
+  Vael steps forward beside the ice-carved archway.
+  "Will you march straight into Ice City now, test yourself against my Frost
+  Vanguard first, or linger longer in the Emerald Forest?"
+choices:
+  - Step through the Frostline Gate into Ice City right now! -> chapter:Ice-City.txt | You pull your cloak tight and descend the crystal steps toward Glaciaris! | xp:100 | flag:ice_gate_open
+  - Duel the Frost Vanguard to prove your mettle first -> combat:frost_vanguard | "Show me what northern steel feels like!" you call out. | xp:140 | flag:ice_gate_open
+  - Stay on the ridge and keep hunting in the forest for now -> reward | You take in the breathtaking view of Ice City—you can enter anytime via 'travel icecity'. | xp:40
+
+# ---------------------------------------------------------------------------
+# Locations
+# ---------------------------------------------------------------------------
+
+[LOCATION: ranger_camp]
+name: Emerald Trailhead Camp
+description: |
+  Canvas pavilions, drying herbs, and glowing amber lanterns nestle beneath
+  giant redwoods. Hunters trade pelts and upgrade gear before venturing deeper.
+rest_allowed: true
+exits:
+  woods -> whispering_woods
+  glade -> river_glade
+npcs: ranger_elise, fletcher_bram
+chapter_exits:
+  - hometown -> Hometown-Levels-1-10.txt | Return south to Sunbrook Hometown
+  - desert -> Desert-Mountain.txt | Follow the dry ridge road to the Desert & Mountains
+
+[LOCATION: whispering_woods]
+name: Whispering Emerald Canopy
+description: |
+  Sun-dappled trails wind between colossal trunks, mossy boulders, and thick
+  ferns. Wolves, trolls, and thorn spirits prowl these hunting grounds.
+rest_allowed: false
+exits:
+  camp -> ranger_camp
+  glade -> river_glade
+chests: mossy_hollow_chest
+enemies: timber_wolf:3, moss_troll:3, thorn_dryad:2
+encounter_chance: 0.4
+events: wounded_stag
+
+[LOCATION: river_glade]
+name: Silverbrook Glade
+description: |
+  A crystal waterfall spills into a mist-shrouded basin. Beyond the stepping
+  stones, silver roots entwine the Moon Shrine Root Gate while a steep switchback
+  climbs toward Frostline Ridge.
+rest_allowed: false
+exits:
+  camp -> ranger_camp
+  woods -> whispering_woods
+  ridge -> frostline_ridge
+doors: shrine_root_door
+enemies: river_hydra:3, elder_treant:2
+encounter_chance: 0.35
+events: lost_hunter
+
+[LOCATION: ancient_shrine]
+name: Overgrown Moon Shrine
+description: |
+  Quiet moonlight filters through a ruined dome onto an altar of silver stone.
+  Here guards the Canopy Apex Behemoth over a gleaming reliquary.
+rest_allowed: true
+exits:
+  glade -> river_glade
+chests: moonlit_reliquary
+enemies: forest_apex_behemoth:1
+
+[LOCATION: frostline_ridge]
+name: Frostline Ridge & Ice Gate
+description: |
+  Evergreen pines frost over with glittering rime as you reach the border of
+  Glaciaris. Far below, the spires of Ice City shimmer under an aurora sky.
+  Use 'travel icecity' whenever you wish to enter Ice City!
+rest_allowed: true
+exits:
+  glade -> river_glade
+npcs: gatekeeper_vael
+events: frost_gate_choice
+chapter_exits:
+  - icecity -> Ice-City.txt | min_level:10 | Step through the Frostline Gate into Glaciaris, the Ice City

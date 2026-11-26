@@ -1,0 +1,502 @@
+=== CHAPTER ===
+id: ice_city
+title: Glaciaris: The Crystal Ice City
+subtitle: Chapter 4 / Standalone - Aurora Spires & Frozen Vaults
+recommended_level: 15
+start_location: crystal_plaza
+starter_gold: 380
+starter_items: glacier_katana, cryo_plate, frostberry_pie, spiced_cider
+starter_skills: aurora_slash, blizzard_lance, glacial_aegis
+intro: |
+  Beneath ribbons of emerald and violet aurora rises Glaciaris—the Crystal Ice
+  City. Lanterns of warm amber glow along translucent bridges, contrasting the
+  roaring hearth of the Spiced Tavern, the Frostforge Armory, the monster-haunted
+  Frozen Harbor, and the towering Frost Spire Arena where the Ice Sovereign waits.
+
+# ---------------------------------------------------------------------------
+# Items
+# ---------------------------------------------------------------------------
+
+[ITEM: glacier_katana]
+name: Glacier Edge Katana
+type: weapon
+description: A razor-clear cryo-steel blade that hums with northern wind.
+price: 450
+attack: 42
+magic: 16
+max_upgrade: 5
+upgrade_cost: 95
+
+[ITEM: aurora_blade]
+name: Sovereign Aurora Blade
+type: weapon
+description: A legendary crystal-forged sword radiating prism light.
+price: 780
+attack: 56
+magic: 24
+max_upgrade: 5
+upgrade_cost: 130
+
+[ITEM: cryo_plate]
+name: Frostweave Cryo-Plate
+type: armor
+description: Fur-lined sapphire steel engineered for subzero battles.
+price: 430
+defense: 32
+max_hp_bonus: 75
+max_upgrade: 5
+upgrade_cost: 90
+
+[ITEM: aurora_mantle]
+name: Sovereign Aurora Armor
+type: armor
+description: Gleaming crystal-scale armor blessed by Ice City artisans.
+price: 740
+defense: 44
+max_hp_bonus: 110
+max_upgrade: 5
+upgrade_cost: 125
+
+[ITEM: aurora_ring]
+name: Aurora Prism Ring
+type: accessory
+description: Refracts arcane energy, empowering Rikito's strikes and spells.
+price: 360
+attack: 8
+defense: 6
+magic: 14
+max_mp_bonus: 35
+max_upgrade: 4
+upgrade_cost: 95
+
+[ITEM: frostberry_pie]
+name: Warm Frostberry Pie
+type: consumable
+description: Sweet spiced pie served piping hot at the tavern. Restores 180 HP.
+price: 75
+hp_restore: 180
+
+[ITEM: elixir_of_legends]
+name: Aurora Grand Elixir
+type: consumable
+description: Alchemical star-frost draft. Restores 320 HP and 90 MP.
+price: 165
+hp_restore: 320
+mp_restore: 90
+
+[ITEM: spiced_cider]
+name: Hearth Spiced Cider
+type: consumable
+description: Cinnamon-clove winter cider that restores 100 MP.
+price: 75
+mp_restore: 100
+
+[ITEM: forge_key]
+name: Cryo-Smith Locker Key
+type: key
+description: A frosted brass key belonging to Frostforge Armory.
+price: 0
+
+[ITEM: vault_crystal_key]
+name: Sunken Vault Crystal Key
+type: key
+description: A prismatic sapphire key that unlocks the Sunken Ice Vault.
+price: 0
+
+[ITEM: solar_flare_scroll]
+name: Tome of Solar Flare
+type: scroll
+description: Teaches the scorching Solar Flare spell—devastating against ice foes.
+price: 290
+teaches: solar_flare
+
+# ---------------------------------------------------------------------------
+# Skills & Magic
+# ---------------------------------------------------------------------------
+
+[SKILL: aurora_slash]
+name: Aurora Crescent
+kind: skill
+element: slash
+description: A luminous arc slash leaving frost-bright afterimages.
+mp_cost: 0
+power: 1.95
+bonus_damage: 20
+effect: bleed
+effect_chance: 0.55
+effect_duration: 2
+cooldown: 2
+unlock_level: 14
+auto_learn: true
+
+[SKILL: prism_breaker]
+name: Prism Tempest Strike
+kind: skill
+element: physical
+description: A rapid three-fold blade combo that shatters crystal defenses.
+mp_cost: 0
+power: 2.4
+bonus_damage: 28
+effect: stun
+effect_chance: 0.45
+effect_duration: 1
+cooldown: 3
+unlock_level: 16
+auto_learn: false
+
+[SKILL: blizzard_lance]
+name: Blizzard Lance
+kind: magic
+element: ice
+description: Hurls an icy spear of northern frost with a high freeze chance.
+mp_cost: 24
+power: 2.1
+bonus_damage: 20
+effect: freeze
+effect_chance: 0.55
+effect_duration: 1
+cooldown: 1
+unlock_level: 14
+auto_learn: true
+
+[SKILL: solar_flare]
+name: Solar Flare
+kind: magic
+element: fire
+description: Unleashes blazing crimson sunlight that melts frozen armor.
+mp_cost: 32
+power: 2.55
+bonus_damage: 28
+effect: burn
+effect_chance: 0.8
+effect_duration: 3
+cooldown: 2
+unlock_level: 15
+auto_learn: false
+
+[SKILL: glacial_aegis]
+name: Glacial Aegis
+kind: magic
+element: ice
+description: Raises a crystalline barrier that halves incoming damage for 2 turns.
+mp_cost: 20
+power: 1.0
+bonus_damage: 0
+target: self
+effect: guard
+effect_duration: 2
+cooldown: 3
+unlock_level: 14
+auto_learn: true
+
+[SKILL: aurora_renewal]
+name: Aurora Renewal
+kind: magic
+element: holy
+description: Channels warm northern light to restore vast HP.
+mp_cost: 26
+power: 1.5
+bonus_damage: 70
+target: self
+effect: heal
+heal_amount: 95
+cooldown: 0
+unlock_level: 15
+auto_learn: true
+
+# ---------------------------------------------------------------------------
+# Enemies & Champions
+# ---------------------------------------------------------------------------
+
+[ENEMY: frost_yeti]
+name: Harbor Frost Yeti
+level: 15
+hp: 340
+attack: 44
+defense: 20
+magic: 12
+xp: 350
+gold: 185
+weakness: fire
+taunt: A towering white beast smashes an ice floe at the harbor edge!
+defeat_text: The yeti dives beneath the dark harbor surf and vanishes.
+abilities: Ice Boulder|1.35|none|0.4
+drops: frostberry_pie:0.55, forge_key:0.35
+
+[ENEMY: ice_wraith]
+name: Crystal Ice Wraith
+level: 16
+hp: 320
+attack: 42
+defense: 18
+magic: 34
+xp: 380
+gold: 200
+weakness: fire
+taunt: Frozen mist condenses into twin phantom scythes!
+defeat_text: The wraith shatters into glittering snowflakes.
+abilities: Chill Scythe|1.35|none|0.45
+drops: spiced_cider:0.6, vault_crystal_key:0.55
+
+[ENEMY: glacier_drake]
+name: Frostwing Harbor Drake
+level: 17
+hp: 410
+attack: 49
+defense: 24
+magic: 28
+xp: 450
+gold: 250
+weakness: lightning
+taunt: A winged ice drake perches atop a frozen mast and screeches!
+defeat_text: The drake spreads frosted wings and flees across the sea ice.
+abilities: Frost Breath|1.4|none|0.4
+drops: elixir_of_legends:0.45, vault_crystal_key:0.75
+
+[ENEMY: cryo_sentinel]
+name: Sunken Vault Sentinel
+level: 17
+hp: 440
+attack: 50
+defense: 27
+magic: 22
+xp: 500
+gold: 290
+weakness: fire
+taunt: Ancient crystal armor awakens to guard the Sunken Ice Vault!
+defeat_text: The sentinel kneels silently, yielding the royal frost chest.
+drops: elixir_of_legends:0.8
+
+[ENEMY: champion_seraphina]
+name: Spire Champion Seraphina
+level: 17
+hp: 460
+attack: 52
+defense: 25
+magic: 32
+xp: 560
+gold: 340
+is_duel: true
+weakness: fire
+taunt: Welcome to the Frost Spire Arena, Rikito! Show me your sharpest form!
+defeat_text: Seraphina bows gracefully. "You are worthy to face the Frost Sovereign."
+abilities: Sapphire Waltz|1.4|bleed|0.4
+flag_on_win: spire_challenger_cleared
+
+[ENEMY: frost_sovereign]
+name: Borealis, The Frost Sovereign
+level: 19
+hp: 650
+attack: 60
+defense: 30
+magic: 42
+xp: 900
+gold: 650
+is_boss: true
+weakness: fire
+taunt: Let us see whether your warm hometown spirit can withstand eternal winter!
+defeat_text: Borealis lowers his crystal scepter with a rare smile. "Glaciaris remembers the brave, Rikito!"
+abilities: Boreal Judgment|1.5|none|0.45, Absolute Zero|1.35|none|0.35
+drops: aurora_blade:1.0, elixir_of_legends:1.0
+flag_on_win: ice_city_champion
+
+# ---------------------------------------------------------------------------
+# NPCs
+# ---------------------------------------------------------------------------
+
+[NPC: herald_lyra]
+name: City Herald Lyra
+role: quest
+greeting: Welcome to Glaciaris, Rikito! Keep warm by the lanterns and explore the districts.
+dialogues:
+  - Visit The Spiced Hearth Tavern for hot pies and cider, or Frostforge Armory to upgrade your gear.
+  - Crystal keys from the Frozen Harbor unlock the Sunken Ice Vault beneath the docks.
+  - When you reach Level 16+, test yourself in the Frost Spire Arena!
+gift_gold: 100
+gift_item: frostberry_pie
+gift_flag: lyra_welcome_gift
+
+[NPC: innkeeper_astrid]
+name: Innkeeper Astrid
+role: shopkeeper
+greeting: Step inside out of the snow! Pie's hot and the cider's spiced just right.
+dialogues:
+  - Nothing beats a Warm Frostberry Pie after tangling with Harbor Yetis!
+shop_items: frostberry_pie, spiced_cider, elixir_of_legends
+
+[NPC: bard_soren]
+name: Winter Bard Soren
+role: villager
+greeting: Ah, a traveler from distant Sunbrook! Have you heard the tale of the Sunken Vault?
+dialogues:
+  - Rumor has it Ice Wraiths and Glacier Drakes near the harbor still carry the Sunken Vault Crystal Key!
+  - Fire spells like Solar Flare melt crystal defenses in half the time.
+
+[NPC: smith_borin]
+name: Master Cryo-Smith Borin
+role: blacksmith
+greeting: Northern cryo-steel holds an edge unlike anything down south! Let's upgrade your kit.
+dialogues:
+  - Use 'upgrade' to temper your weapons, armor, and rings to their peak.
+  - Check out my Tome of Solar Flare if you want fire power in an icy city!
+shop_items: glacier_katana, aurora_blade, cryo_plate, aurora_mantle, aurora_ring, solar_flare_scroll
+can_upgrade: true
+teaches: prism_breaker:320
+
+[NPC: champion_seraphina_npc]
+name: Spire Champion Seraphina
+role: duelist
+greeting: The Frost Spire Arena welcomes challengers from every land.
+dialogues:
+  - Type 'duel seraphina' to test your skill against me before challenging Borealis!
+duel_enemy: champion_seraphina
+
+# ---------------------------------------------------------------------------
+# Doors & Chests
+# ---------------------------------------------------------------------------
+
+[DOOR: ice_vault_door]
+name: Sunken Ice Vault Gate
+description: A thick slab of enchanted sapphire ice sealing a submerged harbor vault.
+target_location: sunken_ice_vault
+locked: true
+key_item: vault_crystal_key
+unlock_text: The Sunken Vault Crystal Key resonates, parting the sapphire ice cleanly!
+
+[CHEST: apprentice_locker]
+name: Cryo-Smith's Frost Locker
+description: A reinforced steel locker beside Borin's quenching trough.
+locked: true
+key_item: forge_key
+gold: 240
+items: aurora_ring, spiced_cider
+unlock_text: You unlock Borin's spare locker and find an Aurora Prism Ring!
+
+[CHEST: royal_frost_chest]
+name: Royal Sunken Vault Chest
+description: An ancient treasure coffer gleaming beneath frozen arches.
+locked: false
+gold: 480
+items: aurora_blade, aurora_mantle, elixir_of_legends
+unlock_text: Crystal dust shimmers as you claim the legendary treasures of Glaciaris!
+
+[CHEST: sovereign_vault]
+name: Frost Spire Trophy Chest
+description: A gilded chest awarded only to champions of the Frost Spire.
+locked: false
+gold: 600
+items: elixir_of_legends, solar_flare_scroll
+unlock_text: You open the Spire Trophy Chest amidst echoing applause!
+
+# ---------------------------------------------------------------------------
+# Events
+# ---------------------------------------------------------------------------
+
+[EVENT: tavern_wager]
+name: Hearthside Riddle & Wager
+trigger: enter
+min_level: 13
+max_level: 30
+once: true
+chance: 0.9
+description: |
+  By the roaring hearth, Winter Bard Soren raises a mug of cider. "Tell me,
+  young Rikito: what burns brighter in the heart of eternal winter—a greedy blade
+  or a warm hearth shared with friends?"
+choices:
+  - "A warm hearth shared—steel is only to protect what matters." -> reward | Soren laughs delightedly and hands you a smithy key he found by the docks! | xp:140 | gold:120 | item:forge_key
+  - "A relentless blade that carves its own dawn!" -> reward | Soren grins at your fierce spirit and tosses you a coin purse and cider. | xp:140 | gold:150 | item:spiced_cider
+
+[EVENT: frozen_shipwreck]
+name: Trapped Icebreaker Crew
+trigger: explore
+min_level: 14
+max_level: 30
+once: true
+chance: 0.8
+description: |
+  Out on the creaking harbor floes, sailors signal frantically from a tilted
+  icebreaker while a Frostwing Harbor Drake circles overhead!
+choices:
+  - Confront the Harbor Drake and protect the ship -> combat:glacier_drake | You leap across the ice floes to meet the drake head-on! | xp:180 | gold:200 | item:elixir_of_legends
+  - Guide the crew across a safe lantern line -> reward | You rig a safety rope to the pier; the captain rewards you with a smithy key. | xp:120 | gold:140 | item:forge_key
+
+# ---------------------------------------------------------------------------
+# Locations
+# ---------------------------------------------------------------------------
+
+[LOCATION: crystal_plaza]
+name: Glaciaris Crystal Plaza
+description: |
+  The dazzling heart of Ice City. Translucent crystal walkways arch over frozen
+  canals lit by warm amber streetlamps. Paths lead to The Spiced Hearth Tavern,
+  Frostforge Armory, the Frozen Harbor, and the Frost Spire Arena.
+rest_allowed: true
+exits:
+  tavern -> warm_hearth_tavern
+  armory -> frostforge_armory
+  harbor -> ice_harbor
+  spire -> spire_gate
+npcs: herald_lyra
+chapter_exits:
+  - forest -> Lush-Forest-Ice-City.txt | Ascend back to Frostline Ridge and the Lush Forest
+  - desert -> Desert-Mountain.txt | Cross the high glacial sky-bridge to the Obsidian Peaks
+  - hometown -> Hometown-Levels-1-10.txt | Board the southern air-sled caravan back to Sunbrook Hometown
+
+[LOCATION: warm_hearth_tavern]
+name: The Spiced Hearth Tavern
+description: |
+  Cedar beams, crackling fires, and the sweet aroma of frostberry pie and warm
+  cider chase away the northern chill.
+rest_allowed: true
+exits:
+  plaza -> crystal_plaza
+npcs: innkeeper_astrid, bard_soren
+events: tavern_wager
+
+[LOCATION: frostforge_armory]
+name: Frostforge Armory
+description: |
+  Blue-flame forges roar beside racks of shimmering cryo-steel blades and
+  sapphire armor. Master Smith Borin inspects every edge with pride.
+rest_allowed: false
+exits:
+  plaza -> crystal_plaza
+npcs: smith_borin
+chests: apprentice_locker
+
+[LOCATION: ice_harbor]
+name: Frozen Harbor
+description: |
+  Frost-rimmed galleons creak against thick sea ice. Yetis, ice wraiths, and
+  harbor drakes prowl the misty piers beside the sealed Sunken Ice Vault Gate.
+rest_allowed: false
+exits:
+  plaza -> crystal_plaza
+doors: ice_vault_door
+enemies: frost_yeti:3, ice_wraith:3, glacier_drake:2
+encounter_chance: 0.4
+events: frozen_shipwreck
+
+[LOCATION: sunken_ice_vault]
+name: Sunken Ice Vault
+description: |
+  Deep beneath the harbor ice, glowing sapphire pillars surround a royal frost
+  coffer guarded by an ancient sentinel.
+rest_allowed: false
+exits:
+  harbor -> ice_harbor
+chests: royal_frost_chest
+enemies: cryo_sentinel:1
+
+[LOCATION: spire_gate]
+name: Frost Spire Arena
+description: |
+  An open-air colosseum of carved diamond-ice beneath swirling auroras. Here
+  stand Spire Champion Seraphina and Borealis, the Frost Sovereign.
+rest_allowed: true
+exits:
+  plaza -> crystal_plaza
+npcs: champion_seraphina_npc
+chests: sovereign_vault
+enemies: frost_sovereign:1

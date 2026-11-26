@@ -1,0 +1,61 @@
+RPGmaster - How to Expand the World with New Chapters
+======================================================
+
+RPGmaster dynamically discovers any valid `.txt` chapter file in this folder
+that starts with a `=== CHAPTER ===` header, and you can also launch any
+chapter directly from the terminal:
+
+    python3 rpgmaster.py <New-Chapter>.txt
+
+1. Asking `agy` to Generate a New Chapter
+-----------------------------------------
+In this folder (`~/RPGmaster`), simply tell `agy`:
+
+  "Read `rpgmaster.py` and an existing chapter like `Ice-City.txt`, then create a
+  new chapter file named `Volcanic-Citadel.txt` (Levels 18-25) starring Rikito
+  with shops, upgrades, duels, locked doors, chests, and branching events. Also
+  wire a `chapter_exits` link from `Ice-City.txt` (`spire_gate`) into
+  `Volcanic-Citadel.txt` and back."
+
+2. Chapter `.txt` Format Overview
+---------------------------------
+Every chapter file starts with:
+  === CHAPTER ===
+  id: <unique_chapter_id>
+  title: <Display Title>
+  subtitle: <Subtitle>
+  recommended_level: <int>
+  start_location: <location_id>
+  starter_gold: <int>
+  starter_items: <comma-separated item_ids>
+  starter_skills: <comma-separated skill_ids>
+  intro: |
+    <Multi-line intro paragraph>
+
+Followed by tagged sections:
+  [ITEM: id]      - Weapons, armor, accessories, consumables, keys, scrolls
+  [SKILL: id]     - Martial skills (`kind: skill`) and spells (`kind: magic`)
+  [ENEMY: id]     - Monsters, duelists (`is_duel: true`), bosses (`is_boss: true`)
+  [NPC: id]       - Villagers, shopkeepers, blacksmiths (`can_upgrade: true`),
+                    trainers (`teaches: skill:cost`), and duelists
+  [DOOR: id]      - Locked/unlocked passages revealing `target_location`
+  [CHEST: id]     - Loot containers with gold and items
+  [EVENT: id]     - Level-scaled, random, or branching choice events
+  [LOCATION: id]  - Rooms/areas with `exits`, `npcs`, `enemies`, `doors`,
+                    `chests`, `events`, and `chapter_exits`
+
+3. Connecting Chapters Dynamically
+----------------------------------
+Inside any `[LOCATION: id]` block, add `chapter_exits:` entries:
+
+  chapter_exits:
+    - skyisland -> Sky-Island.txt | min_level:18 | Sail the aurora airship!
+
+Or trigger a transition directly from an `[EVENT: id]` choice:
+
+  choices:
+    - Board the airship now -> chapter:Sky-Island.txt | Off you soar! | xp:100
+
+When Rikito transitions between chapters or loads `rikito_save.json`, his
+level, stats, gold, inventory, equipped gear, learned skills/magic, and
+unlocked/chosen paths are all preserved automatically.

@@ -1,0 +1,714 @@
+=== CHAPTER ===
+id: hometown
+title: Sunbrook Hometown: Warm Hearths & Rising Steel
+subtitle: Chapter 1 (Levels 1-10)
+recommended_level: 1
+start_location: town_square
+starter_gold: 65
+starter_items: wooden_bokken, linen_tunic, sugar_tart
+starter_skills: quick_slash
+intro: |
+  Morning sunlight spills across the cobblestones of Sunbrook, Rikito's quiet
+  hometown. The scent of fresh shortcake drifts from Sweet Whisk Bakery, roasted
+  beans perfume the air outside Ember Bean Cafe, and the clang of wooden blades
+  echoes from the Training Yard. Rumors say strange beasts have stirred beyond
+  the meadows—perfect for a young adventurer sharpening his skills from Level 1
+  to Level 10 before setting out into the wider world.
+
+# ---------------------------------------------------------------------------
+# Items
+# ---------------------------------------------------------------------------
+
+[ITEM: wooden_bokken]
+name: Wooden Bokken
+type: weapon
+description: A balanced oak practice sword carried by Sunbrook trainees.
+price: 25
+attack: 5
+max_upgrade: 5
+upgrade_cost: 20
+
+[ITEM: iron_blade]
+name: Iron Shortblade
+type: weapon
+description: A reliable steel edge forged for town patrols and meadow skirmishes.
+price: 90
+attack: 12
+max_upgrade: 5
+upgrade_cost: 35
+
+[ITEM: sunbrook_blade]
+name: Sunbrook Crestblade
+type: weapon
+description: An heirloom blade etched with golden rays, warm to the touch.
+price: 220
+attack: 20
+magic: 5
+max_upgrade: 5
+upgrade_cost: 55
+
+[ITEM: linen_tunic]
+name: Linen Traveler Tunic
+type: armor
+description: Light, comfortable everyday attire sewn in Sunbrook.
+price: 20
+defense: 3
+max_upgrade: 4
+upgrade_cost: 20
+
+[ITEM: padded_vest]
+name: Padded Leather Vest
+type: armor
+description: Boiled leather plates offering solid defense against claws and blades.
+price: 85
+defense: 9
+max_hp_bonus: 15
+max_upgrade: 5
+upgrade_cost: 35
+
+[ITEM: steel_cuirass]
+name: Sunbrook Steel Cuirass
+type: armor
+description: Polished town-guard armor built for real expeditions.
+price: 210
+defense: 16
+max_hp_bonus: 30
+max_upgrade: 5
+upgrade_cost: 55
+
+[ITEM: copper_charm]
+name: Warm Copper Charm
+type: accessory
+description: A lucky hometown trinket that steadies Rikito's focus.
+price: 75
+attack: 3
+magic: 4
+max_mp_bonus: 10
+max_upgrade: 3
+upgrade_cost: 40
+
+[ITEM: sugar_tart]
+name: Honey Sugar Tart
+type: consumable
+description: Sweet Whisk's signature tart. Restores 35 HP.
+price: 18
+hp_restore: 35
+
+[ITEM: berry_shortcake]
+name: Strawberry Shortcake
+type: consumable
+description: Fluffy cream sponge topped with Sunbrook berries. Restores 70 HP.
+price: 38
+hp_restore: 70
+
+[ITEM: golden_millefeuille]
+name: Golden Mille-Feuille
+type: consumable
+description: Baker Mika's masterwork pastry. Restores 120 HP and 20 MP.
+price: 75
+hp_restore: 120
+mp_restore: 20
+
+[ITEM: espresso_shot]
+name: Ember Espresso Shot
+type: consumable
+description: Intense dark roast that snaps the mind awake. Restores 25 MP.
+price: 20
+mp_restore: 25
+
+[ITEM: velvet_latte]
+name: Velvet Cinnamon Latte
+type: consumable
+description: Silky steamed milk and spice. Restores 25 HP and 45 MP.
+price: 45
+hp_restore: 25
+mp_restore: 45
+
+[ITEM: spiced_jerky]
+name: Spiced Beef Jerky
+type: consumable
+description: Ironcleaver's cured travel meat. Restores 45 HP.
+price: 22
+hp_restore: 45
+
+[ITEM: hearth_steak]
+name: Sizzling Hearth Steak
+type: consumable
+description: A thick, peppered cut grilled to perfection. Restores 95 HP.
+price: 52
+hp_restore: 95
+
+[ITEM: cellar_key]
+name: Rusted Cellar Key
+type: key
+description: A heavy iron key stamped with the Sunbrook Butcher's mark.
+price: 0
+
+[ITEM: oak_key]
+name: Hollow Oak Key
+type: key
+description: A brass key tied with green twine, lost in Sunbrook Meadow.
+price: 0
+
+[ITEM: frost_scroll]
+name: Tome of Frost Spark
+type: scroll
+description: A dusty spell scroll teaching the Ice Bolt spell.
+price: 110
+teaches: ice_bolt
+
+# ---------------------------------------------------------------------------
+# Skills & Magic
+# ---------------------------------------------------------------------------
+
+[SKILL: quick_slash]
+name: Quick Slash
+kind: skill
+element: physical
+description: A swift upward cut that leaves enemies reeling.
+mp_cost: 0
+power: 1.45
+bonus_damage: 5
+effect: bleed
+effect_chance: 0.4
+effect_duration: 2
+cooldown: 2
+unlock_level: 1
+auto_learn: true
+
+[SKILL: whirlwind_cut]
+name: Whirlwind Cut
+kind: skill
+element: slash
+description: A spinning blade sweep honed in the Training Yard.
+mp_cost: 0
+power: 1.85
+bonus_damage: 10
+effect: stun
+effect_chance: 0.35
+effect_duration: 1
+cooldown: 3
+unlock_level: 5
+auto_learn: false
+
+[SKILL:ember_spark]
+name: Ember Spark
+kind: magic
+element: fire
+description: Launches a crackling bolt of cafe-ember flame that may burn foes.
+mp_cost: 12
+power: 1.55
+bonus_damage: 8
+effect: burn
+effect_chance: 0.65
+effect_duration: 2
+cooldown: 0
+unlock_level: 1
+auto_learn: false
+
+[SKILL: ice_bolt]
+name: Ice Bolt
+kind: magic
+element: ice
+description: Fires a jagged shard of frost with a chance to freeze the target.
+mp_cost: 16
+power: 1.65
+bonus_damage: 10
+effect: freeze
+effect_chance: 0.45
+effect_duration: 1
+cooldown: 1
+unlock_level: 3
+auto_learn: false
+
+[SKILL: sunburst_guard]
+name: Sunburst Aegis
+kind: magic
+element: holy
+description: Surrounds Rikito in golden light, halving damage for 2 turns.
+mp_cost: 14
+power: 1.0
+bonus_damage: 0
+target: self
+effect: guard
+effect_duration: 2
+cooldown: 3
+unlock_level: 4
+auto_learn: true
+
+# ---------------------------------------------------------------------------
+# Enemies
+# ---------------------------------------------------------------------------
+
+[ENEMY: flour_rat]
+name: Plump Flour-Rat
+level: 1
+hp: 34
+attack: 8
+defense: 2
+magic: 1
+xp: 22
+gold: 12
+weakness: fire
+taunt: Squeak! The rat guards a stolen sack of pastry flour!
+defeat_text: The oversized rat scurries out the back alley, leaving the flour safe.
+drops: sugar_tart:0.45
+
+[ENEMY: alley_imp]
+name: Mischievous Alley Imp
+level: 3
+hp: 58
+attack: 12
+defense: 4
+magic: 8
+xp: 38
+gold: 22
+weakness: holy
+taunt: Hehehe! Shiny pockets, young human!
+defeat_text: The imp vanishes in a puff of soot, dropping a few coins.
+drops: espresso_shot:0.4
+
+[ENEMY: meadow_slime]
+name: Emerald Meadow Slime
+level: 2
+hp: 46
+attack: 10
+defense: 4
+magic: 3
+xp: 28
+gold: 15
+weakness: fire
+taunt: Blorp! A bouncy slime blocks the footpath.
+defeat_text: The slime pops harmlessly into dew.
+drops: sugar_tart:0.3
+
+[ENEMY: wild_boar]
+name: Tusked Meadow Boar
+level: 5
+hp: 95
+attack: 17
+defense: 7
+magic: 2
+xp: 65
+gold: 35
+weakness: ice
+taunt: The boar snorts and paws the turf, ready to charge!
+defeat_text: The boar retreats into the brush.
+drops: spiced_jerky:0.6, oak_key:0.4
+
+[ENEMY: cellar_alpha_rat]
+name: Cellar King Rat
+level: 6
+hp: 125
+attack: 20
+defense: 8
+magic: 4
+xp: 90
+gold: 55
+is_boss: true
+weakness: fire
+taunt: Red eyes gleam from behind stacked barrels!
+defeat_text: The Cellar King collapses, leaving the vault safe for Goro's deliveries.
+drops: hearth_steak:0.8
+flag_on_win: cellar_cleared
+
+[ENEMY: bandit_scout]
+name: Red-Scarf Bandit
+level: 7
+hp: 135
+attack: 22
+defense: 10
+magic: 5
+xp: 105
+gold: 60
+weakness: slash
+taunt: Hand over your pastry money, town kid!
+defeat_text: The bandit drops his pouch and bolts down the road.
+drops: oak_key:0.5, spiced_jerky:0.5
+
+[ENEMY: rogue_captain]
+name: Bandit Captain Vorn
+level: 9
+hp: 210
+attack: 28
+defense: 13
+magic: 10
+xp: 200
+gold: 140
+is_boss: true
+weakness: ice
+taunt: Think a hometown rookie can stop the Red-Scarf crew? Show me!
+defeat_text: Vorn yields his blade and orders his gang out of Sunbrook forever.
+abilities: Cleaving Strike|1.35|bleed|0.4
+drops: hearth_steak:1.0, copper_charm:0.5
+flag_on_win: frontier_cleared
+
+[ENEMY: apprentice_ren]
+name: Apprentice Ren
+level: 2
+hp: 55
+attack: 11
+defense: 5
+magic: 4
+xp: 40
+gold: 20
+is_duel: true
+taunt: Let's test our footwork, Rikito! First to yield buys coffee!
+defeat_text: Ren lowers his bokken with a grin. "Clean parry, Rikito!"
+
+[ENEMY: instructor_sato]
+name: Instructor Sato
+level: 6
+hp: 145
+attack: 21
+defense: 12
+magic: 8
+xp: 120
+gold: 75
+is_duel: true
+taunt: Show me everything you've learned in Sunbrook, Rikito!
+defeat_text: Sato nods proudly. "Your stance has real weight now."
+abilities: Iron Sweep|1.3|none|0.35
+
+[ENEMY: champion_haru]
+name: Town Champion Haru
+level: 10
+hp: 240
+attack: 30
+defense: 15
+magic: 14
+xp: 260
+gold: 180
+is_duel: true
+taunt: Before you leave Sunbrook for the wider world, cross blades with me!
+defeat_text: Haru salutes you. "You're ready for the Desert and the Ice Frontier, Rikito."
+abilities: Gale Edge|1.4|bleed|0.35
+flag_on_win: hometown_champion
+
+# ---------------------------------------------------------------------------
+# NPCs
+# ---------------------------------------------------------------------------
+
+[NPC: elder_rowan]
+name: Elder Rowan
+role: quest
+greeting: Welcome back to the Square, Rikito. Sunbrook always looks brighter with you around.
+dialogues:
+  - Visit Mika's Cake Shop, Kaito's Cafe, and Goro's Meat Shop before heading into the Meadow.
+  - Once you reach Level 5 or defeat the Bandit Captain, the Crossroads Gate leads onward to the Desert or the Lush Forest!
+  - Training with Sato at the Training Yard is the fastest way to upgrade your blade and armor.
+gift_gold: 30
+gift_item: copper_charm
+gift_flag: elder_starter_gift
+
+[NPC: baker_mika]
+name: Baker Mika
+role: shopkeeper
+greeting: Morning, Rikito! Everything just came out of the oven—smell that butter and berry glaze!
+dialogues:
+  - My Strawberry Shortcake keeps half the town guard on their feet.
+  - Keep a Golden Mille-Feuille in your bag for tough boss fights!
+shop_items: sugar_tart, berry_shortcake, golden_millefeuille
+
+[NPC: barista_kaito]
+name: Barista Kaito
+role: shopkeeper
+greeting: Pull up a stool, Rikito. Need an espresso to top off your MP, or a little fire magic?
+dialogues:
+  - Magic burns through MP quickly—espresso and lattes keep spells flowing.
+  - Travelers from the Desert say duelists gather in Crimson Canyon these days.
+shop_items: espresso_shot, velvet_latte, frost_scroll
+teaches: ember_spark:45
+
+[NPC: butcher_goro]
+name: Butcher Goro
+role: shopkeeper
+greeting: Hah! Good timing, Rikito! Grab some jerky or a sizzling steak for the road.
+dialogues:
+  - Something big broke into the old alley cellar behind my shop. Take this key if you're brave enough to clear it out!
+  - Strong meat makes a strong sword arm!
+shop_items: spiced_jerky, hearth_steak
+gift_item: cellar_key
+gift_flag: goro_cellar_key
+
+[NPC: instructor_sato]
+name: Instructor Sato
+role: blacksmith
+greeting: Posture straight, Rikito! I can forge upgrades onto your gear, teach techniques, or spar with you.
+dialogues:
+  - Use 'upgrade' anytime here to temper your weapons and armor!
+  - Use 'duel' or 'attack' here to spar with me when you're ready for Level 6+.
+shop_items: wooden_bokken, iron_blade, padded_vest, steel_cuirass
+can_upgrade: true
+teaches: whirlwind_cut:85, ice_bolt:75
+duel_enemy: instructor_sato
+
+[NPC: trainee_ren]
+name: Apprentice Ren
+role: duelist
+greeting: Hey Rikito! Wanna warm up with a quick practice duel?
+dialogues:
+  - I've been practicing all morning! Type 'duel' to spar with me!
+duel_enemy: apprentice_ren
+
+[NPC: scout_reina]
+name: Frontier Scout Reina
+role: duelist
+greeting: The roads outside Sunbrook are heating up. Need a final test before leaving town?
+dialogues:
+  - East takes you across scorching dunes toward Mountain Dungeons. North winds lead through the Lush Forest to Ice City.
+  - Town Champion Haru is visiting the Crossroads—challenge him if you've hit Level 8-10!
+duel_enemy: champion_haru
+
+# ---------------------------------------------------------------------------
+# Doors & Chests
+# ---------------------------------------------------------------------------
+
+[DOOR: cellar_iron_door]
+name: Rusted Cellar Door
+description: A heavy iron door leading down beneath Butcher Goro's old storage alley.
+target_location: cellar_vault
+locked: true
+key_item: cellar_key
+unlock_text: You turn Goro's Rusted Cellar Key in the lock. Cold damp air rises from below!
+
+[CHEST: baker_pantry_chest]
+name: Ribboned Pantry Chest
+description: A small cedar chest tucked beside Mika's flour barrels.
+locked: false
+gold: 35
+items: sugar_tart, espresso_shot
+unlock_text: Mika winks as you open the spare pantry box for a neighborhood bonus!
+
+[CHEST: heirloom_chest]
+name: Dusty Heirloom Chest
+description: A brass-bound chest hidden behind the cellar's wine racks.
+locked: false
+gold: 95
+items: sunbrook_blade, frost_scroll
+unlock_text: Beneath cobwebs, you uncover an heirloom Crestblade and a spell scroll!
+
+[CHEST: hollow_oak_chest]
+name: Moss-Covered Meadow Chest
+description: A sturdy chest nestled inside a hollow oak tree.
+locked: true
+key_item: oak_key
+gold: 110
+items: golden_millefeuille, steel_cuirass
+unlock_text: The Hollow Oak Key clicks! Inside lies gleaming gear and gold!
+
+# ---------------------------------------------------------------------------
+# Branching & Randomized Story Events (Levels 1-10)
+# ---------------------------------------------------------------------------
+
+[EVENT: bakery_flour_mischief]
+name: Flour-Rat Commotion
+trigger: enter
+min_level: 1
+max_level: 5
+once: true
+chance: 1.0
+description: |
+  As you step into Sweet Whisk Bakery, a sack of premium pastry flour tips over!
+  A plump, oversized Flour-Rat hisses from behind the display case while Mika
+  clutches her rolling pin.
+choices:
+  - Chase and battle the Flour-Rat -> combat:flour_rat | You vault the counter and corner the furry thief! | xp:20 | gold:15 | flag:helped_bakery
+  - Lure it outside with a sugar crust -> reward | You toss a crust into the alley and sweep the floor. Mika beams with gratitude. | xp:25 | item:berry_shortcake | flag:helped_bakery
+
+[EVENT: cafe_rumors]
+name: Midnight Bean Rumors
+trigger: explore
+min_level: 1
+max_level: 10
+once: false
+chance: 0.75
+description: |
+  At a corner table in Ember Bean Cafe, cloaked travelers trade stories about
+  treasure in the Meadow and duelists waiting in Crimson Canyon.
+choices:
+  - Buy them a round of espressos (15g) for tips -> reward | You share coffee and learn a clever combat stance! | xp:35 | item:espresso_shot
+  - Listen quietly while sipping water -> reward | You pick up useful rumors about the bandits' weak spot. | xp:20
+
+[EVENT: stray_cat_alley]
+name: The Alley Cat's Shiny Find
+trigger: enter
+min_level: 2
+max_level: 9
+once: true
+chance: 0.85
+description: |
+  A sleek calico cat watches you from atop a rain barrel, pawing at a glittering
+  coin pouch and a small vial near the cellar door.
+choices:
+  - Pet the cat gently and offer a snack -> reward | The cat purrs, rubs your shin, and nudges the pouch toward you! | xp:20 | gold:40 | item:spiced_jerky
+  - Check the shadows for imps first -> combat:alley_imp | Good instinct—an Alley Imp drops from the eaves! | xp:25 | gold:20
+
+[EVENT: butcher_delivery]
+name: Goro's Urgent Crate Run
+trigger: enter
+min_level: 3
+max_level: 8
+once: true
+chance: 0.8
+description: |
+  Butcher Goro wipes his brow. "Rikito! My spice crate fell off the cart near
+  the meadow edge, and wild boars are sniffing around it!"
+choices:
+  - Dash out and fight off the boar -> combat:wild_boar | You sprint toward the meadow edge and face the tusked beast! | xp:40 | gold:35 | item:hearth_steak | flag:saved_goro_crate
+  - Help Goro repack the remaining stock inside -> reward | You organize the cold cellar shelves efficiently. | xp:30 | gold:25
+
+[EVENT: meadow_peddler]
+name: Lost Meadow Peddler
+trigger: explore
+min_level: 4
+max_level: 10
+once: true
+chance: 0.65
+description: |
+  A cheerful peddler waves from beside an overturned cart in Sunbrook Meadow.
+  "Young swordsman! Help me lift this axle and I'll share my rarest stock!"
+choices:
+  - Lift the heavy cart and guard the road -> reward | With steady footing you right the cart! The peddler gifts you a rare charm. | xp:55 | gold:50 | item:golden_millefeuille
+  - Scout ahead and clear out a lurking bandit -> combat:bandit_scout | You spot a Red-Scarf Bandit eyeing the cart and strike first! | xp:45 | gold:40
+
+[EVENT: bandit_ultimatum]
+name: Vorn's Crossroads Ambush
+trigger: enter
+min_level: 6
+max_level: 10
+once: true
+chance: 1.0
+forbidden_flag: frontier_cleared
+description: |
+  Near the Sunbrook Crossroads Gate, Bandit Captain Vorn steps onto the road
+  with two lackeys. "Nobody leaves Sunbrook without paying our toll, kid!"
+choices:
+  - Draw your weapon and challenge Captain Vorn! -> combat:rogue_captain | "Then earn your toll in steel!" you reply. | xp:60 | gold:60 | flag:frontier_cleared
+  - Outmaneuver them through the brush for now -> reward | You slip past their watchline safely, though Vorn still patrols the meadow. | xp:20
+
+# ---------------------------------------------------------------------------
+# Locations
+# ---------------------------------------------------------------------------
+
+[LOCATION: town_square]
+name: Sunbrook Town Square
+description: |
+  The cheerful stone heart of Sunbrook. A sunlit fountain bubbles at the center,
+  surrounded by cozy timber shops: Sweet Whisk Bakery to the west, Ember Bean
+  Cafe to the east, Ironcleaver Butcher to the south, and the Training Yard
+  to the north.
+rest_allowed: true
+exits:
+  bakery -> cake_shop
+  cafe -> coffee_shop
+  butcher -> meat_shop
+  north -> training_yard
+  alley -> old_cellar_alley
+  meadow -> meadow_outskirts
+  crossroads -> chapter_crossroads
+npcs: elder_rowan
+
+[LOCATION: cake_shop]
+name: Sweet Whisk Bakery
+description: |
+  Warm vanilla and toasted sugar fill this cozy shop. Glass cases glitter
+  with berry shortcakes, sugar tarts, and golden mille-feuilles.
+rest_allowed: true
+exits:
+  square -> town_square
+npcs: baker_mika
+chests: baker_pantry_chest
+events: bakery_flour_mischief
+
+[LOCATION: coffee_shop]
+name: Ember Bean Cafe
+description: |
+  Soft jazz hums beneath copper lamps and the hiss of espresso steam. Maps of
+  distant deserts and snowy cities hang beside chalkboard menus.
+rest_allowed: true
+exits:
+  square -> town_square
+npcs: barista_kaito
+events: cafe_rumors
+
+[LOCATION: meat_shop]
+name: Ironcleaver Butcher
+description: |
+  Sizzling aromas of peppered steak and smoked jerky drift from an open hearth
+  grill. Strings of garlic and iron cleavers line the timber wall.
+rest_allowed: false
+exits:
+  square -> town_square
+  alley -> old_cellar_alley
+npcs: butcher_goro
+events: butcher_delivery
+
+[LOCATION: training_yard]
+name: Maplevale Training Yard
+description: |
+  Sand-packed sparring rings, wooden dummies, and an outdoor forge anvil.
+  Town youths practice swordsmanship here under Instructor Sato's watchful eye.
+rest_allowed: true
+exits:
+  square -> town_square
+  meadow -> meadow_outskirts
+npcs: instructor_sato, trainee_ren
+
+[LOCATION: old_cellar_alley]
+name: Mossy Back Alley
+description: |
+  A quiet cobblestone lane tucked behind the butcher and bakery. Ivy creeps
+  around a heavy iron cellar door leading underground.
+rest_allowed: false
+exits:
+  square -> town_square
+  butcher -> meat_shop
+doors: cellar_iron_door
+enemies: alley_imp:2, flour_rat:1
+encounter_chance: 0.25
+events: stray_cat_alley
+
+[LOCATION: cellar_vault]
+name: Abandoned Cellar Vault
+description: |
+  Cool stone arches stretch beneath Sunbrook. Stacked casks and forgotten
+  crates hide an old heirloom chest—and oversized cellar pests.
+rest_allowed: false
+exits:
+  up -> old_cellar_alley
+chests: heirloom_chest
+enemies: cellar_alpha_rat:1, alley_imp:2
+encounter_chance: 0.4
+
+[LOCATION: meadow_outskirts]
+name: Sunbrook Meadow
+description: |
+  Rolling green hills dotted with wildflowers and ancient oaks. Slimes, wild
+  boars, and Red-Scarf bandits roam the tall grass—prime ground for leveling
+  toward Level 10.
+rest_allowed: false
+exits:
+  square -> town_square
+  training -> training_yard
+  crossroads -> chapter_crossroads
+chests: hollow_oak_chest
+enemies: meadow_slime:3, wild_boar:3, bandit_scout:2, rogue_captain:1
+encounter_chance: 0.35
+events: meadow_peddler
+
+[LOCATION: chapter_crossroads]
+name: Sunbrook Crossroads Gate
+description: |
+  An arched stone signpost marking the edge of Rikito's hometown. One signpost
+  points east toward scorching Desert sands and Mountain Dungeons; the other
+  points north into the Lush Forest leading toward the Ice City.
+rest_allowed: true
+exits:
+  square -> town_square
+  meadow -> meadow_outskirts
+npcs: scout_reina
+events: bandit_ultimatum
+chapter_exits:
+  - desert -> Desert-Mountain.txt | min_level:5 | Cross the Sun-Scorched Pass into the Desert & Mountain Dungeons
+  - forest -> Lush-Forest-Ice-City.txt | min_level:6 | Enter the Lush Emerald Forest leading toward Ice City

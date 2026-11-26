@@ -1,0 +1,516 @@
+=== CHAPTER ===
+id: desert_mountain
+title: Sands of Duels & Obsidian Peaks
+subtitle: Chapter 2 - Desert & Mountain Dungeons
+recommended_level: 8
+start_location: oasis_camp
+starter_gold: 180
+starter_items: sunsteel_scimitar, nomad_coat, cactus_tonic, desert_tea
+starter_skills: mirage_slash, sand_flame
+intro: |
+  Heat shimmers across endless red dunes as Rikito arrives at the Mirage Oasis
+  Outpost. Beyond the palms lie the Crimson Dunes, the proving grounds of
+  Duelist's Canyon, and the jagged Obsidian Peaks—home to ancient mountain
+  dungeons, hidden vaults, and fierce rivals.
+
+# ---------------------------------------------------------------------------
+# Items
+# ---------------------------------------------------------------------------
+
+[ITEM: sunsteel_scimitar]
+name: Sunsteel Scimitar
+type: weapon
+description: A curved desert blade forged to cut swiftly through dry winds.
+price: 180
+attack: 22
+magic: 4
+max_upgrade: 5
+upgrade_cost: 55
+
+[ITEM: obsidian_edge]
+name: Obsidian Greatsword
+type: weapon
+description: Volcanic glass bound in dark iron. Devastating in dungeon battles.
+price: 340
+attack: 32
+magic: 8
+max_upgrade: 5
+upgrade_cost: 80
+
+[ITEM: nomad_coat]
+name: Nomad Desert Coat
+type: armor
+description: Layered crimson cloth over bronze scales, built for sandstorms.
+price: 170
+defense: 15
+max_hp_bonus: 25
+max_upgrade: 5
+upgrade_cost: 50
+
+[ITEM: sandsteel_mail]
+name: Sandsteel Brigandine
+type: armor
+description: Masterwork desert-forged armor resistant to scorching heat and claws.
+price: 330
+defense: 24
+max_hp_bonus: 45
+max_upgrade: 5
+upgrade_cost: 75
+
+[ITEM: sunstone_ring]
+name: Sunstone Signet
+type: accessory
+description: Glows with stored desert warmth, boosting attack and magic.
+price: 210
+attack: 6
+magic: 8
+max_mp_bonus: 20
+max_upgrade: 4
+upgrade_cost: 65
+
+[ITEM: cactus_tonic]
+name: Cool Cactus Tonic
+type: consumable
+description: Refreshing desert elixir. Restores 85 HP.
+price: 42
+hp_restore: 85
+
+[ITEM: oasis_elixir]
+name: Royal Oasis Elixir
+type: consumable
+description: Golden date-infused draft. Restores 160 HP and 35 MP.
+price: 90
+hp_restore: 160
+mp_restore: 35
+
+[ITEM: desert_tea]
+name: Spiced Mint Tea
+type: consumable
+description: Aromatic oasis tea that sharpens arcane focus. Restores 55 MP.
+price: 45
+mp_restore: 55
+
+[ITEM: canyon_key]
+name: Duelist's Brass Key
+type: key
+description: Awarded for proving yourself in Duelist's Canyon.
+price: 0
+
+[ITEM: vault_rune]
+name: Obsidian Vault Rune
+type: key
+description: A glowing rune slab that unlocks the Mountain Sanctum door.
+price: 0
+
+[ITEM: quake_scroll]
+name: Scroll of Magma Burst
+type: scroll
+description: Teaches the fiery Magma Burst spell.
+price: 160
+teaches: magma_burst
+
+# ---------------------------------------------------------------------------
+# Skills & Magic
+# ---------------------------------------------------------------------------
+
+[SKILL: mirage_slash]
+name: Mirage Slash
+kind: skill
+element: slash
+description: A dazzling double-step strike honed against desert duelists.
+mp_cost: 0
+power: 1.65
+bonus_damage: 10
+effect: bleed
+effect_chance: 0.5
+effect_duration: 2
+cooldown: 2
+unlock_level: 7
+auto_learn: true
+
+[SKILL: canyon_breaker]
+name: Canyon Breaker
+kind: skill
+element: physical
+description: A crushing overhead cleave capable of shattering stone armor.
+mp_cost: 0
+power: 2.05
+bonus_damage: 16
+effect: stun
+effect_chance: 0.45
+effect_duration: 1
+cooldown: 3
+unlock_level: 10
+auto_learn: false
+
+[SKILL: sand_flame]
+name: Sirocco Flame
+kind: magic
+element: fire
+description: Sweeps the foe in superheated desert wind, inflicting Burn.
+mp_cost: 18
+power: 1.75
+bonus_damage: 12
+effect: burn
+effect_chance: 0.7
+effect_duration: 2
+cooldown: 1
+unlock_level: 8
+auto_learn: true
+
+[SKILL: magma_burst]
+name: Magma Burst
+kind: magic
+element: fire
+description: Erupts molten rock beneath the enemy for heavy fire damage.
+mp_cost: 26
+power: 2.15
+bonus_damage: 18
+effect: burn
+effect_chance: 0.75
+effect_duration: 3
+cooldown: 2
+unlock_level: 10
+auto_learn: false
+
+[SKILL: oasis_spring]
+name: Oasis Spring
+kind: magic
+element: holy
+description: Calls cool desert spring magic to heal deep wounds.
+mp_cost: 18
+power: 1.3
+bonus_damage: 32
+target: self
+effect: heal
+heal_amount: 48
+cooldown: 0
+unlock_level: 9
+auto_learn: true
+
+# ---------------------------------------------------------------------------
+# Enemies & Duelists
+# ---------------------------------------------------------------------------
+
+[ENEMY: dune_scorpion]
+name: Giant Dune Scorpion
+level: 8
+hp: 155
+attack: 25
+defense: 11
+magic: 6
+xp: 125
+gold: 65
+weakness: ice
+taunt: Chitinous pincers snap from beneath the crimson sand!
+defeat_text: The scorpion burrows away into the dunes.
+drops: cactus_tonic:0.5
+
+[ENEMY: desert_raider]
+name: Red-Sash Raider
+level: 9
+hp: 175
+attack: 28
+defense: 12
+magic: 8
+xp: 145
+gold: 85
+weakness: slash
+taunt: Nobody crosses the Crimson Dunes without paying tribute!
+defeat_text: The raider flees over the ridge.
+drops: desert_tea:0.45, cactus_tonic:0.4
+
+[ENEMY: sand_wraith]
+name: Mirage Wraith
+level: 10
+hp: 195
+attack: 26
+defense: 10
+magic: 20
+xp: 170
+gold: 95
+weakness: fire
+taunt: Shifting sands coil into a spectral blade!
+defeat_text: The wraith scatters into harmless golden dust.
+abilities: Dust Vortex|1.3|none|0.4
+drops: desert_tea:0.6
+
+[ENEMY: duelist_kael]
+name: Mirage Blade Kael
+level: 10
+hp: 230
+attack: 31
+defense: 14
+magic: 12
+xp: 230
+gold: 160
+is_duel: true
+weakness: none
+taunt: Welcome to Duelist's Canyon, Rikito! Let's see if Sunbrook steel holds up!
+defeat_text: Kael sheathes his twin blades and tosses you a brass key. "Well fought!"
+abilities: Twin Mirage|1.35|bleed|0.35
+drops: canyon_key:1.0
+flag_on_win: defeated_kael
+
+[ENEMY: duelist_nyra]
+name: Sandstorm Duelist Nyra
+level: 12
+hp: 290
+attack: 36
+defense: 16
+magic: 18
+xp: 310
+gold: 220
+is_duel: true
+weakness: ice
+taunt: Defeat me, and the Obsidian Peaks gate opens to you!
+defeat_text: Nyra salutes with a grin. "The mountain dungeon is yours to conquer."
+abilities: Sandstorm Crescent|1.4|none|0.4
+flag_on_win: obsidian_gate_unlocked
+
+[ENEMY: stone_gargoyle]
+name: Obsidian Gargoyle
+level: 11
+hp: 240
+attack: 33
+defense: 19
+magic: 10
+xp: 210
+gold: 115
+weakness: physical
+taunt: Stone wings crack free from the cavern ceiling!
+defeat_text: The gargoyle crumbles into volcanic shards.
+drops: oasis_elixir:0.35
+
+[ENEMY: magma_slime]
+name: Molten Magma Slime
+level: 12
+hp: 260
+attack: 34
+defense: 15
+magic: 22
+xp: 240
+gold: 130
+weakness: ice
+taunt: Sizzling lava bubbles across the cavern floor!
+defeat_text: The magma cools into inert basalt.
+abilities: Lava Splash|1.3|burn|0.45
+drops: vault_rune:0.6, desert_tea:0.5
+
+[ENEMY: obsidian_warden]
+name: Obsidian Mountain Warden
+level: 14
+hp: 420
+attack: 44
+defense: 22
+magic: 24
+xp: 500
+gold: 360
+is_boss: true
+weakness: ice
+taunt: A towering colossus of magma and obsidian blocks the mountain pass!
+defeat_text: The Warden shatters in a cascade of light, revealing the northern ridges!
+abilities: Tectonic Slam|1.45|none|0.45, Cinder Roar|1.3|burn|0.35
+drops: oasis_elixir:1.0, sunstone_ring:0.75
+flag_on_win: mountain_cleared
+
+# ---------------------------------------------------------------------------
+# NPCs
+# ---------------------------------------------------------------------------
+
+[NPC: merchant_zara]
+name: Caravan Merchant Zara
+role: shopkeeper
+greeting: Step out of the sun, Rikito! Fresh cactus tonics and spiced tea right here.
+dialogues:
+  - Travelers heading into the Obsidian Dungeon always pack Royal Oasis Elixirs.
+  - Duelists in the canyon respect courage—and good armor!
+shop_items: cactus_tonic, oasis_elixir, desert_tea, nomad_coat, sunstone_ring
+
+[NPC: smith_tariq]
+name: Desert Smith Tariq
+role: blacksmith
+greeting: Dry air makes for clean tempering! Let's upgrade your blade or forge obsidian steel.
+dialogues:
+  - Use 'upgrade' anytime at my anvil to reinforce weapons, armor, or accessories.
+  - I can also teach you Canyon Breaker once you're ready to smash stone gargoyles.
+shop_items: sunsteel_scimitar, obsidian_edge, sandsteel_mail, quake_scroll
+can_upgrade: true
+teaches: canyon_breaker:150
+
+[NPC: duelist_kael_npc]
+name: Mirage Blade Kael
+role: duelist
+greeting: Looking for a proper desert duel, Rikito?
+dialogues:
+  - Best me in a duel and take the Brass Key to the Canyon Trophy Chest!
+  - Nyra holds the seal to the Obsidian Mountain Dungeon deeper in the canyon.
+duel_enemy: duelist_kael
+
+[NPC: duelist_nyra_npc]
+name: Sandstorm Duelist Nyra
+role: duelist
+greeting: Only fighters who stand their ground in a storm survive the Obsidian Peaks.
+dialogues:
+  - Ready to test your blade against me? Type 'duel nyra' when you're prepared.
+duel_enemy: duelist_nyra
+
+# ---------------------------------------------------------------------------
+# Doors & Chests
+# ---------------------------------------------------------------------------
+
+[DOOR: obsidian_gate]
+name: Obsidian Peaks Gate
+description: A towering basalt gate carved with mountain runes leading into the dungeon.
+target_location: obsidian_dungeon_1
+locked: true
+required_flag: obsidian_gate_unlocked
+unlock_text: With Nyra's acknowledgment, the basalt seals slide apart into the mountain cavern!
+
+[DOOR: sanctum_vault_door]
+name: Runed Sanctum Door
+description: An ancient iron-and-lava gate sealing the Heart of the Mountain.
+target_location: obsidian_sanctum
+locked: true
+key_item: vault_rune
+unlock_text: You press the Obsidian Vault Rune into the recess. The sanctum doors groan open!
+
+[CHEST: sun_buried_chest]
+name: Half-Buried Caravan Chest
+description: A weathered travel chest sticking out of a crimson dune.
+locked: false
+gold: 130
+items: oasis_elixir, sunstone_ring
+unlock_text: You brush away the hot sand and pry open the lost caravan chest!
+
+[CHEST: canyon_trophy_chest]
+name: Duelist's Trophy Chest
+description: An ornate bronze chest resting on the canyon victory podium.
+locked: true
+key_item: canyon_key
+gold: 200
+items: obsidian_edge, oasis_elixir
+unlock_text: The Duelist's Brass Key turns smoothly—inside gleams an Obsidian Greatsword!
+
+[CHEST: miner_strongbox]
+name: Ancient Miner's Strongbox
+description: A reinforced iron box beside abandoned mining carts.
+locked: false
+gold: 150
+items: vault_rune, desert_tea
+unlock_text: Inside the strongbox you recover a glowing Obsidian Vault Rune and tea!
+
+[CHEST: warden_hoard]
+name: Sovereign Mountain Hoard
+description: A crystalline chest resting behind the Warden's obsidian throne.
+locked: false
+gold: 350
+items: sandsteel_mail, oasis_elixir, quake_scroll
+unlock_text: You claim the mountain dungeon's ancient treasure hoard!
+
+# ---------------------------------------------------------------------------
+# Events
+# ---------------------------------------------------------------------------
+
+[EVENT: buried_caravan]
+name: Stranded Caravan in the Dunes
+trigger: explore
+min_level: 7
+max_level: 16
+once: true
+chance: 0.75
+description: |
+  Sinking wagon wheels jut from a steep dune while a Sand Wraith circles above
+  a chest of caravan supplies.
+choices:
+  - Drive off the Mirage Wraith and secure the supplies -> combat:sand_wraith | You sprint up the dune with blade drawn! | xp:60 | gold:80 | item:cactus_tonic
+  - Slip around the dune and recover a stray satchel quietly -> reward | You rescue the satchel without waking the spirit. | xp:45 | gold:65 | item:desert_tea
+
+[EVENT: ancient_inscriptions]
+name: Glowing Mountain Runes
+trigger: enter
+min_level: 9
+max_level: 20
+once: true
+chance: 1.0
+description: |
+  Faint amber runes pulse along the Obsidian Antechamber walls, humming with
+  forgotten mountain magic.
+choices:
+  - Trace the runes carefully to absorb their warmth -> heal | Soothing warmth surges through your veins, restoring full HP and MP! | xp:70
+  - Pry loose a crystal shard embedded in the wall -> reward | You pocket a valuable shard, though the runes go dark. | xp:40 | gold:110
+
+# ---------------------------------------------------------------------------
+# Locations
+# ---------------------------------------------------------------------------
+
+[LOCATION: oasis_camp]
+name: Mirage Oasis Outpost
+description: |
+  Emerald date palms shade a cool turquoise spring amidst endless crimson sand.
+  Merchant tents, lanterns, and Desert Smith Tariq's open-air forge welcome
+  travelers before they enter the dunes.
+rest_allowed: true
+exits:
+  dunes -> crimson_dunes
+  canyon -> duelists_canyon
+npcs: merchant_zara, smith_tariq
+chapter_exits:
+  - hometown -> Hometown-Levels-1-10.txt | Return with the Sunbrook Caravan to Hometown
+  - forest -> Lush-Forest-Ice-City.txt | Follow the northern oasis trail toward the Lush Forest
+
+[LOCATION: crimson_dunes]
+name: Crimson Dunes
+description: |
+  Rolling waves of copper-red sand under a blazing sky. Giant scorpions,
+  desert raiders, and mirages test every traveler's stamina.
+rest_allowed: false
+exits:
+  oasis -> oasis_camp
+  canyon -> duelists_canyon
+chests: sun_buried_chest
+enemies: dune_scorpion:3, desert_raider:3, sand_wraith:2
+encounter_chance: 0.4
+events: buried_caravan
+
+[LOCATION: duelists_canyon]
+name: Duelist's Canyon
+description: |
+  Red sandstone cliffs tower above a wind-carved arena where desert duelists
+  prove their honor. Beyond the podium stands the sealed Obsidian Peaks Gate.
+rest_allowed: true
+exits:
+  oasis -> oasis_camp
+  dunes -> crimson_dunes
+npcs: duelist_kael_npc, duelist_nyra_npc
+doors: obsidian_gate
+chests: canyon_trophy_chest
+
+[LOCATION: obsidian_dungeon_1]
+name: Obsidian Antechamber
+description: |
+  Jagged volcanic pillars glow faintly with veins of molten gold. Gargoyles
+  perch overhead while magma slimes slither past old mining rails.
+rest_allowed: false
+exits:
+  canyon -> duelists_canyon
+doors: sanctum_vault_door
+chests: miner_strongbox
+enemies: stone_gargoyle:3, magma_slime:3
+encounter_chance: 0.4
+events: ancient_inscriptions
+
+[LOCATION: obsidian_sanctum]
+name: Heart of the Mountain
+description: |
+  A vast subterranean dome opening onto a high glacial sky-bridge on the far
+  side of the peaks. Here waits the Obsidian Mountain Warden—and paths onward
+  into colder realms.
+rest_allowed: false
+exits:
+  back -> obsidian_dungeon_1
+chests: warden_hoard
+enemies: obsidian_warden:1
+chapter_exits:
+  - forest -> Lush-Forest-Ice-City.txt | Descend the northern mountain ridge into the Lush Forest
+  - icecity -> Ice-City.txt | min_level:12 | flag:mountain_cleared | Cross the high glacial sky-bridge straight to Ice City
